@@ -1,0 +1,49 @@
+{
+  "environment": {
+    "python": "3.11.2",
+    "platform": "Linux-6.12.105+-x86_64-with-glibc2.36",
+    "cpu_count": 2,
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "total_wall_clock_sec": 11.25
+  },
+  "unit_tests": {
+    "max_global_err": 2.220446049250313e-16,
+    "max_psdp_err": 1.249000902703301e-16,
+    "max_local_err": 7.771561172376096e-16,
+    "max_pairwise_err": 3.3306690738754696e-16
+  },
+  "headline": {
+    "n_datasets": 10,
+    "n_seeds": 5,
+    "total_paired_runs": 50,
+    "mean_test_auroc": 0.7596105283688054,
+    "mean_test_acc": 0.7147520109833236,
+    "mean_bcd_ms": 0.20300553399920318,
+    "mean_naive_ms": 0.7016382660015097,
+    "mean_psdp_ms": 0.3060495780002839,
+    "mean_speedup_vs_naive": 3.311027616611581,
+    "mean_speedup_vs_psdp": 1.5188442277178313,
+    "mean_speedup_vs_exhaustive_d18": 57.11894049443854,
+    "max_bcd_err_all_runs": 3.3306690738754696e-16,
+    "max_fwd_err_all_runs": 2.4077153605632506e-05,
+    "wilcoxon_p_vs_naive": 8.881784197001252e-16,
+    "wilcoxon_p_vs_psdp": 5.1034731995969196e-11,
+    "scale_d200_bcd_ms": 2.7207159999989017,
+    "scale_d200_naive_ms": 87.12837399991713,
+    "scale_d200_speedup_vs_naive": 32.0240605781538,
+    "stability_bcd_max_err": 3.3306690738754696e-16,
+    "stability_fwd_failure_rate": 0.37777777777777777,
+    "mt_50taus_speedup_vs_naive": 163.6251246833405,
+    "mt_50taus_speedup_vs_bcd_noreuse": 16.198532608461313,
+    "cohort_hamming_speedup": 1.0756990742642971,
+    "cohort_hamming_max_err": 3.0531133177191805e-16,
+    "pairwise_gc_ms": 1.314286999900105,
+    "pairwise_d50_ms": 11.007765999920593,
+    "mean_kendall_unif_vs_emp": 0.8835081259542505,
+    "mean_top1_unif_match": 0.88,
+    "german_denied_score": 6,
+    "german_approved_score": 3,
+    "german_tau": 4
+  }
+}
